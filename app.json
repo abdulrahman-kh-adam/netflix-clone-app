@@ -1,0 +1,19 @@
+{
+    "expo": {
+        "name": "Netflix Clone",
+        "slug": "netflix-clone",
+        "version": "1.0.0",
+        "orientation": "portrait",
+        "userInterfaceStyle": "dark",
+        "scheme": "netflixclone",
+        "ios": { "supportsTablet": true, "bundleIdentifier": "com.example.netflixclone" },
+        "android": {
+            "package": "com.example.netflixclone"
+        },
+        "extra": {
+            "TMDB_API_KEY": "74b8fdaea2c27618e10bbaa8cdbc81a9",
+            "TMDB_BASE_URL": "https://api.themoviedb.org/3",
+            "TMDB_IMAGE_URL": "https://image.tmdb.org/t/p"
+        }
+    }
+}
